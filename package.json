@@ -37,11 +37,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/AAA/workbuddy-openai-bridge.git"
+    "url": "https://github.com/ysq-666/workbuddy-openai-bridge.git"
   },
-  "homepage": "https://github.com/AAA/workbuddy-openai-bridge#readme",
+  "homepage": "https://github.com/ysq-666/workbuddy-openai-bridge#readme",
   "bugs": {
-    "url": "https://github.com/AAA/workbuddy-openai-bridge/issues"
+    "url": "https://github.com/ysq-666/workbuddy-openai-bridge/issues"
   },
   "optionalDependencies": {
     "dsh-connect-workbuddy": "^5.0.0"
