@@ -1,20 +1,21 @@
 # 发布到 GitHub（快速清单）
 
-1. 在 GitHub 新建一个空仓库，例如 `workbuddy-openai-bridge`（不要勾选 README/LICENSE，本地已有）。
-2. 确认 `package.json` 里的 `repository` / `homepage` / `bugs` 三个 URL 指向你的真实用户名（当前是 `AAA`，改成你自己的）。
-3. 本地初始化并推送：
+仓库已经 `git init` + 提交好了，分支是 `main`。推送只需两步：
+
+1. **在 GitHub 网页新建一个空仓库** `workbuddy-openai-bridge`（不要勾选 README / license，本地已有）。
+2. **双击 `push-to-github.bat`**，输入你的 GitHub 用户名，回车。
+
+脚本会自动把 `package.json` 里的 URL 改成你的用户名，并设置远程、推送。第一次推送 GitHub 会要凭据：用户名填你的 GitHub 用户名，密码处填 **Personal Access Token**（不是登录密码）。生成 token：GitHub → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token，勾选 `repo` 权限。
+
+也可手动推送（等效）：
 
    ```powershell
-   cd C:\Users\AAA\Desktop\测试\workbuddy-openai-bridge
-   git init
-   git add .
-   git commit -m "Initial release: WorkBuddy -> OpenAI-compatible bridge"
-   git branch -M main
+   cd <这个文件夹>
    git remote add origin https://github.com/<你的用户名>/workbuddy-openai-bridge.git
    git push -u origin main
    ```
 
-4. （可选）打 tag 发 Release：
+（可选）打 tag 发 Release：
 
    ```powershell
    git tag v1.0.0
